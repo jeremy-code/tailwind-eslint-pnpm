@@ -203,6 +203,9 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+patchedDependencies:
+  eslint-plugin-tailwindcss: 7fc937f2f12fd5953b93dc525ac1f58ff7ef3d8f0aa8adacf31c766f5529e622
+
 importers:
 
   .:
@@ -234,7 +237,7 @@ importers:
         version: 10.0.1(eslint@10.8.0(jiti@2.7.0))
       eslint-plugin-tailwindcss:
         specifier: ^4.2.0
-        version: 4.2.0(eslint@10.8.0(jiti@2.7.0))(tailwindcss@4.3.3)(typescript@6.0.3)
+        version: 4.2.0(patch_hash=7fc937f2f12fd5953b93dc525ac1f58ff7ef3d8f0aa8adacf31c766f5529e622)(eslint@10.8.0(jiti@2.7.0))(tailwindcss@4.3.3)(typescript@6.0.3)
 
 packages:
 
@@ -860,7 +863,7 @@ snapshots:
 
   escape-string-regexp@4.0.0: {}
 
-  eslint-plugin-tailwindcss@4.2.0(eslint@10.8.0(jiti@2.7.0))(tailwindcss@4.3.3)(typescript@6.0.3):
+  eslint-plugin-tailwindcss@4.2.0(patch_hash=7fc937f2f12fd5953b93dc525ac1f58ff7ef3d8f0aa8adacf31c766f5529e622)(eslint@10.8.0(jiti@2.7.0))(tailwindcss@4.3.3)(typescript@6.0.3):
     dependencies:
       '@typescript-eslint/utils': 8.65.0(eslint@10.8.0(jiti@2.7.0))(typescript@6.0.3)
       eslint: 10.8.0(jiti@2.7.0)

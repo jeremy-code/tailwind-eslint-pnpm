@@ -1,0 +1,52 @@
+diff --git a/lib/worker/candidates-to-css.mjs b/lib/worker/candidates-to-css.mjs
+index 935f04072e3f7911fc1299d886800b1d8f193f2b..e2cd697127c34049085469cdb5cbcdb965480dc7 100644
+--- a/lib/worker/candidates-to-css.mjs
++++ b/lib/worker/candidates-to-css.mjs
+@@ -19,7 +19,7 @@ runAsWorker(
+      */
+     className,
+   ) => {
+-    const utils = new TailwindUtils();
++    const utils = new TailwindUtils({ paths: [import.meta.url] });
+     await utils.loadConfigV4(cssConfigPath);
+     if (!utils.context) {
+       throw new Error(
+diff --git a/lib/worker/get-sorted-class-names.mjs b/lib/worker/get-sorted-class-names.mjs
+index eabef369c937ee3cafa68959e69f682c0a4580a8..35b7564f3a6a877464fe9de6ec2e2da7682fa194 100644
+--- a/lib/worker/get-sorted-class-names.mjs
++++ b/lib/worker/get-sorted-class-names.mjs
+@@ -19,7 +19,7 @@ runAsWorker(
+      */
+     unorderedClassNames,
+   ) => {
+-    const utils = new TailwindUtils();
++    const utils = new TailwindUtils({ paths: [import.meta.url] });
+     await utils.loadConfigV4(cssConfigPath);
+     if (!utils.context) {
+       throw new Error(
+diff --git a/lib/worker/is-valid-class-name.mjs b/lib/worker/is-valid-class-name.mjs
+index 9c9314442e7e9085b9d88624e026e850ad093816..7aae05f5e50ada145a428d8f48abbceef75153a5 100644
+--- a/lib/worker/is-valid-class-name.mjs
++++ b/lib/worker/is-valid-class-name.mjs
+@@ -19,7 +19,7 @@ runAsWorker(
+      */
+     className,
+   ) => {
+-    const utils = new TailwindUtils();
++    const utils = new TailwindUtils({ paths: [import.meta.url] });
+     await utils.loadConfigV4(cssConfigPath);
+     if (!utils.context) {
+       throw new Error(
+diff --git a/lib/worker/load-theme.mjs b/lib/worker/load-theme.mjs
+index bd7536ed2cd84975de89597d0166ede810c87b87..53b5ce6461d6ce1b97f396bb890221a861fa044a 100644
+--- a/lib/worker/load-theme.mjs
++++ b/lib/worker/load-theme.mjs
+@@ -15,7 +15,7 @@ runAsWorker(
+      */
+     cssConfigPath,
+   ) => {
+-    const utils = new TailwindUtils();
++    const utils = new TailwindUtils({ paths: [import.meta.url] });
+     await utils.loadConfigV4(cssConfigPath);
+     if (!utils.context) {
+       throw new Error(
