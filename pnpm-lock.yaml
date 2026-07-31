@@ -204,7 +204,7 @@ settings:
   excludeLinksFromLockfile: false
 
 patchedDependencies:
-  eslint-plugin-tailwindcss: 7fc937f2f12fd5953b93dc525ac1f58ff7ef3d8f0aa8adacf31c766f5529e622
+  tailwind-api-utils: b3812dd07a1de9834022d8644d529d4c7d1389bc92236495a7ef96b90a144a18
 
 importers:
 
@@ -237,7 +237,7 @@ importers:
         version: 10.0.1(eslint@10.8.0(jiti@2.7.0))
       eslint-plugin-tailwindcss:
         specifier: ^4.2.0
-        version: 4.2.0(patch_hash=7fc937f2f12fd5953b93dc525ac1f58ff7ef3d8f0aa8adacf31c766f5529e622)(eslint@10.8.0(jiti@2.7.0))(tailwindcss@4.3.3)(typescript@6.0.3)
+        version: 4.2.0(eslint@10.8.0(jiti@2.7.0))(tailwindcss@4.3.3)(typescript@6.0.3)
 
 packages:
 
@@ -863,14 +863,14 @@ snapshots:
 
   escape-string-regexp@4.0.0: {}
 
-  eslint-plugin-tailwindcss@4.2.0(patch_hash=7fc937f2f12fd5953b93dc525ac1f58ff7ef3d8f0aa8adacf31c766f5529e622)(eslint@10.8.0(jiti@2.7.0))(tailwindcss@4.3.3)(typescript@6.0.3):
+  eslint-plugin-tailwindcss@4.2.0(eslint@10.8.0(jiti@2.7.0))(tailwindcss@4.3.3)(typescript@6.0.3):
     dependencies:
       '@typescript-eslint/utils': 8.65.0(eslint@10.8.0(jiti@2.7.0))(typescript@6.0.3)
       eslint: 10.8.0(jiti@2.7.0)
       postcss: 8.5.24
       postcss-nested: 7.0.2(postcss@8.5.24)
       synckit: 0.11.13
-      tailwind-api-utils: 1.0.3(tailwindcss@4.3.3)
+      tailwind-api-utils: 1.0.3(patch_hash=b3812dd07a1de9834022d8644d529d4c7d1389bc92236495a7ef96b90a144a18)(tailwindcss@4.3.3)
       tailwindcss: 4.3.3
     optionalDependencies:
       typescript: 6.0.3
@@ -1108,7 +1108,7 @@ snapshots:
     dependencies:
       '@pkgr/core': 0.3.6
 
-  tailwind-api-utils@1.0.3(tailwindcss@4.3.3):
+  tailwind-api-utils@1.0.3(patch_hash=b3812dd07a1de9834022d8644d529d4c7d1389bc92236495a7ef96b90a144a18)(tailwindcss@4.3.3):
     dependencies:
       enhanced-resolve: 5.24.4
       jiti: 2.7.0

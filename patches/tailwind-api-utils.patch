@@ -1,0 +1,32 @@
+diff --git a/dist/index.cjs b/dist/index.cjs
+index 71ea06db889648a0aec74ce64a127101f9dc4045..2d14fc1d7b6bd532686887c1a2be77dd4d6258b9 100644
+--- a/dist/index.cjs
++++ b/dist/index.cjs
+@@ -370,7 +370,10 @@ class TailwindUtils {
+   context = null;
+   extractor = null;
+   constructor(options) {
+-    this.packageInfo = localPkg.getPackageInfoSync("tailwindcss", options);
++    this.packageInfo = localPkg.getPackageInfoSync("tailwindcss", options) ?? localPkg.getPackageInfoSync("tailwindcss", {
++      ...options,
++      paths: [...options?.paths ?? [], (typeof document === 'undefined' ? require('u' + 'rl').pathToFileURL(__filename).href : (_documentCurrentScript && _documentCurrentScript.tagName.toUpperCase() === 'SCRIPT' && _documentCurrentScript.src || new URL('index.cjs', document.baseURI).href))]
++    });
+     if (!this.packageInfo) {
+       throw new Error("Could not find tailwindcss");
+     }
+diff --git a/dist/index.mjs b/dist/index.mjs
+index da05972c7da9c34343d23242aa128c3baf588b6c..4c17c541b46003ad480f3fe57fc29a3d1b720893 100644
+--- a/dist/index.mjs
++++ b/dist/index.mjs
+@@ -360,7 +360,10 @@ class TailwindUtils {
+   context = null;
+   extractor = null;
+   constructor(options) {
+-    this.packageInfo = getPackageInfoSync("tailwindcss", options);
++    this.packageInfo = getPackageInfoSync("tailwindcss", options) ?? getPackageInfoSync("tailwindcss", {
++      ...options,
++      paths: [...options?.paths ?? [], import.meta.url]
++    });
+     if (!this.packageInfo) {
+       throw new Error("Could not find tailwindcss");
+     }

@@ -3,4 +3,4 @@ packages:
   - packages/*
 
 patchedDependencies:
-  eslint-plugin-tailwindcss: patches/eslint-plugin-tailwindcss.patch
+  tailwind-api-utils: patches/tailwind-api-utils.patch
